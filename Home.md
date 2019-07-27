@@ -70,7 +70,7 @@ The Fabtotum consists of the following mechanical parts:
 [4Axis Milling Workflow](4-axis-milling-workflow)  
 [PCB Milling Workflow](PCB-Milling-Workflow-(without-PCBMill))  
 [PCB Milling Workflow (without PCB Mill plugin)](PCB-Milling-Workflow-(with-PCBMill))  
-[CAM Software](CAM_Software)  
+[CAM Software](CAM-Software)  
 [Fusion 360 CAM setting](Fusion-360-CAM-setting)  
 [Mills and drills](Mill-and-drills)  
 [Materials](Materials)  
